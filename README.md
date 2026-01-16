@@ -53,7 +53,11 @@ This is a stripped-down, public version of a live trading system. The production
 - Separate models for long and short predictions
 - Additional ML and mechanical strategies in the portfolio
 
-These details are intentionally omitted to protect proprietary information.
+**Live Performance (as of Jan 2026):**
+- Win Rate: ~60%
+- Sharpe Ratio: ~1.89
+
+These metrics are from the production system using proprietary features, not this public codebase.
 
 ## Technical Implementation
 
